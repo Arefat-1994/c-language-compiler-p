@@ -1,0 +1,28 @@
+digraph Minimized_DFA {
+  rankdir=LR;
+  node [shape=circle];
+  "" [shape=none];
+  "" -> "M0" [color="green"];
+  "M0" [shape=circle, color="green", style=filled, fillcolor="lightgreen"];
+  "M1" [shape=circle];
+  "M2" [shape=circle];
+  "M3" [shape=circle];
+  "M4" [shape=circle];
+  "M5" [shape=circle];
+  "M6" [shape=doublecircle, color="blue", style=filled, fillcolor="lightblue"];
+  "M7" [shape=doublecircle, color="blue", style=filled, fillcolor="lightblue"];
+  "M0" -> "M1" [label="a"];
+  "M1" -> "M2" [label="a"];
+  "M1" -> "M3" [label="b"];
+  "M2" -> "M4" [label="a"];
+  "M2" -> "M3" [label="b"];
+  "M3" -> "M5" [label="a"];
+  "M3" -> "M3" [label="b"];
+  "M4" -> "M6" [label="a"];
+  "M4" -> "M3" [label="b"];
+  "M5" -> "M4" [label="a"];
+  "M6" -> "M6" [label="a"];
+  "M6" -> "M7" [label="b"];
+  "M7" -> "M5" [label="a"];
+  "M7" -> "M7" [label="b"];
+}

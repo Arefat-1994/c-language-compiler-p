@@ -1,0 +1,9 @@
+digraph DFA {
+  rankdir=LR;
+  node [shape=circle];
+  "" [shape=none];
+  "" -> "{q0}" [color="green"];
+  "{q0}" [shape=circle, color="green", style=filled, fillcolor="lightgreen"];
+  "{q1}" [shape=circle, color="red", style=filled, fillcolor="lightcoral"];
+  "{q0}" -> "{q1}" [label="a"];
+}

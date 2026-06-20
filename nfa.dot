@@ -1,0 +1,15 @@
+digraph NFA {
+  rankdir=LR;
+  node [shape=circle];
+  "" [shape=none];
+  "" -> "q1" [color="green"];
+  "q1" [shape=circle, color="green", style=filled, fillcolor="lightgreen"];
+  "q2" [shape=circle];
+  "q3" [shape=circle];
+  "q4" [shape=doublecircle, color="red", style=filled, fillcolor="lightcoral"];
+  "q2" -> "q3" [label="b"];
+  "q3" -> "q3" [label="a"];
+  "q3" -> "q4" [label="b"];
+  "q4" -> "q4" [label="a"];
+  "q4" -> "q4" [label="b"];
+}
